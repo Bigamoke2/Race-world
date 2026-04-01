@@ -49,7 +49,7 @@ const[success,setSucces]=useState("")
         {error}<br/>
         {success}<br/>
         </div>
-     <form action="" id='form' onSubmit={handleSubmit}><br />
+     <form action="" id='form2' onSubmit={handleSubmit}><br />
         <input type="text" placeholder='Enter username' className='form-control' onChange={(e)=>setUsername(e.target.value)} /><br /><br />
         <input type="text" placeholder='Enter email' className='form-control' onChange={(e)=>setEmail(e.target.value)}/><br /><br />
         <input type="text" placeholder='Enter phone number' className='form-control' onChange={(e)=>setPhonenumber(e.target.value)}/><br /><br />

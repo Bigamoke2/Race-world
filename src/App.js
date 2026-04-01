@@ -9,10 +9,13 @@ import Getcars from './components/Getcars';
 import Addcars from './components/Addcars';
 import Mpesapay from './components/Mpesapay';
 import Footer from './components/Footer';
+import Navbar from './components/Navbar';
+import reportWebVitals from './components/Reportweb';
 
 function App() {
   return (
     <Router>
+     <Navbar/>
     <div className="App">
       
       <div className='App-header'>
@@ -22,8 +25,8 @@ function App() {
       <nav>
       <br /> <Link to="/signup" className='btn btn-outline-dark ms-2'>Sign up</Link>
         <Link to="/signin" className='btn btn-outline-dark ms-2'>Sign in</Link>
-        <Link to="/" className='btn btn-outline-dark ms-2'>Getcars</Link>
-        <Link to="/addcars"className='btn btn-outline-dark ms-2'>Addcars</Link>
+        <Link to="/addcars" className='btn btn-outline-dark ms-2'>Getcars</Link>
+        <Link to="/"className='btn btn-outline-dark ms-2'>Addcars</Link>
         
       </nav>
       <Routes>

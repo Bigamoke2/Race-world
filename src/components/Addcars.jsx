@@ -50,7 +50,7 @@ const Addcars = () => {
         </nav>
 
         {/* form */}
-        <form action="" id='form' onSubmit={handleSubmit}>
+        <form action="" id='form2' onSubmit={handleSubmit}>
         <input type="text"
          placeholder='product name' 
          className='formcontrol w-100' 
